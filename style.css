@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+}
+body{
+    background-color: rgb(164, 177, 178);
+    flex-wrap: nowrap;
+}
+
+ul{
+    display: flex;
+    justify-content: center;
+list-style: none;
+gap: 30px;
+position: relative;
+top: -10px;
+height: 160px;
+
+}
+nav{
+    border-radius: 6px;
+    position: relative;
+    top: 90px;
+    background-color: rgb(53, 50, 50);
+    color: white;
+    
+    height: 70px;
+    
+
+}
+h1{
+    position: relative;
+    left: 80px;
+    top: 20px;
+}
+button{
+    position: absolute;
+    top: -10px;
+    right: 100px;
+    background-color: cadetblue;
+    width: 100px;
+    padding: 10px;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    font-weight: bold;
+
+}
+
+.one{
+    position: relative;
+    left: 1050px;
+}
+.two{
+    position: relative;
+    right: 500px;
+}    
+.three{
+    background-color: darkorchid;
+    position: absolute;
+    right: 450px;
+}
+.four{
+    position: relative;
+    left:350px;
+}
+.five{
+    background-color: indianred;
+    position: absolute;
+    left:820px;
+}
